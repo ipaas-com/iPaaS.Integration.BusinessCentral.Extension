@@ -17,7 +17,7 @@ From Business Central version 30, Microsoft's own pages can no longer be publish
 
 | File | What it is |
 | --- | --- |
-| `iPaaS.com-Business-Central-Extension.app` | The extension. Install it in the Business Central admin center. |
+| `iPaaS.com-Business-Central-Extension.zip` | The extension. Extract the `.app` file from it and install that file in the Business Central admin center. |
 | `iPaaS.com-Page-Customization-Starter-Project.zip` | A starter project for a Business Central developer who needs to add your own fields to the extension's pages. Most environments do not need it. |
 
 ## Instructions
